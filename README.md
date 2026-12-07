@@ -11,7 +11,7 @@ for chromium users, just add the path to the file in the "New tab page" option (
 
 if you'd like to activate the time and date, remove the commenting out characters (<!--) in the "index.html"   
 
-you can also host the page directly from [my github website](https://nohaidea.github.io/weebox-startpage/).
+you can also host the page directly from [my github website](https://z212ola.github.io/weebox-startpage/).
 
 preview:
 ![image](https://github.com/user-attachments/assets/bce747cc-d1ee-47b4-8bf4-a6886e12c55f)
